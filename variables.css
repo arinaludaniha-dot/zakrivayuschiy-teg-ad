@@ -1,0 +1,17 @@
+:root {
+  --font-main: Inter, Arial, sans-serif;
+  --font-accent: PressStart2P, monospace;
+  --font-weight-body: 400;
+  --font-weight-title: 700;
+  --page-background:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(#e7e7e7 0.01%, #1a1a1a 100%);
+  --surface: #fff;
+  --accent: #000;
+  --button-text-color: #fff;
+  --label-outline: #fff;
+  --heart-contour: #000;
+  --heart-fill: #f00;
+  --layout-width: clamp(375px, 48.61vw, 700px);
+}
